@@ -597,7 +597,7 @@
       ],
       "source": "elcano",
       "logo": "assets/logos/monogram-rfef-tv.png",
-      "logoBg": "light"
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-laliga-4",
@@ -2278,7 +2278,7 @@
         }
       ],
       "logo": "assets/logos/monogram-viasat-sport.png",
-      "logoBg": "light"
+      "logoBg": "dark"
     },
     {
       "id": "ziggo-sport",
