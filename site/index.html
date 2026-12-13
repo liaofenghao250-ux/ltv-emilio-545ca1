@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102a43">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="La TV de Emilio: tus canales, ordenados y fáciles.">
+  <title>La TV de Emilio</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <rect x="6" y="18" width="52" height="34" rx="8" fill="#f6f3ec"/>
+            <path d="M27 27l13 10-13 10z" fill="#e8b04b"/>
+            <path d="M21 10l11 8M43 10L32 18" stroke="#f6f3ec" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>La TV de Emilio</h1>
+          <p id="status" class="status" role="status">Cargando canales…</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="installBtn" class="icon-btn install-btn" type="button" hidden aria-label="Instalar La TV de Emilio en el móvil">↓</button>
+        <button id="helpBtn" class="icon-btn" type="button" aria-label="Ayuda: cómo se usa">?</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <div id="offline" class="offline" role="status" hidden>Sin internet: la lista se ve, pero la tele no.</div>
+
+      <section id="continueSection" class="continue" hidden aria-labelledby="continueName">
+        <div class="continue-copy">
+          <p class="eyebrow">Seguir viendo</p>
+          <h2 id="continueName"></h2>
+          <p id="continueMeta" class="continue-meta"></p>
+        </div>
+        <a id="continueBtn" class="btn btn-light" href="#">Ver</a>
+      </section>
+
+      <section id="setupBanner" class="setup" hidden aria-labelledby="setupTitle">
+        <div class="setup-icon" aria-hidden="true">📺</div>
+        <div class="setup-copy">
+          <h2 id="setupTitle">Falta un paso: instala AceStream</h2>
+          <p id="setupText">Esta web abre los canales en la app gratuita AceStream. Instálala una vez y vuelve.</p>
+        </div>
+        <div class="setup-actions">
+          <a id="setupStore" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=org.acestream.node" target="_blank" rel="noopener">Instalar AceStream</a>
+          <button id="setupDismiss" class="btn btn-ghost" type="button">Ya la tengo</button>
+        </div>
+      </section>
+
+      <nav id="categories" class="chips" aria-label="Categorías"></nav>
+
+      <div class="list-head">
+        <p id="count" class="count" role="status"></p>
+        <button id="reloadBtn" class="link-btn" type="button" hidden>Reintentar</button>
+      </div>
+
+      <section id="grid" class="grid" aria-live="polite"></section>
+      <p id="empty" class="empty" hidden></p>
+    </main>
+
+    <footer class="footer">
+      <span>Hecho para Emilio · sin anuncios propios · sin cookies</span>
+      <button id="aboutBtn" class="link-btn" type="button">Acerca de</button>
+    </footer>
+  </div>
+
+  <dialog id="channelDialog" class="sheet" aria-labelledby="dlgName">
+    <div class="sheet-head">
+      <div class="sheet-title">
+        <span id="dlgLogo" class="logo logo-lg"></span>
+        <div class="sheet-title-text">
+          <h2 id="dlgName"></h2>
+          <p id="dlgMeta" class="muted"></p>
+        </div>
+      </div>
+      <button class="icon-btn icon-btn-dark" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    <div class="sheet-body">
+      <a id="dlgOpen" class="btn btn-primary btn-xl" href="#" hidden>Ver</a>
+      <button id="dlgPlay" class="btn btn-primary btn-xl" type="button">Ver</button>
+      <p id="dlgHint" class="hint">Si no se ve, toca otra señal.</p>
+      <div id="dlgSignals" class="signals"></div>
+      <button id="dlgFav" class="btn btn-ghost" type="button">☆ Añadir a favoritos</button>
+      <button id="dlgCopy" class="btn btn-ghost" type="button" hidden>Copiar enlace para VLC</button>
+    </div>
+  </dialog>
+
+  <dialog id="helpDialog" class="sheet" aria-labelledby="helpTitle">
+    <div class="sheet-head">
+      <h2 id="helpTitle">Cómo se usa</h2>
+      <button class="icon-btn icon-btn-dark" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    <div class="sheet-body help">
+      <ol class="steps">
+        <li>
+          <strong id="helpStep1Title">Instala AceStream</strong>
+          <span id="helpStep1Text">Es gratis. Solo hace falta la primera vez.</span>
+          <a id="helpStore" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=org.acestream.node" target="_blank" rel="noopener">Instalar AceStream</a>
+        </li>
+        <li>
+          <strong id="helpStep2Title">Toca un canal y dale a "Ver"</strong>
+          <span id="helpStep2Text">Se abrirá AceStream y empezará la tele.</span>
+        </li>
+        <li>
+          <strong id="helpStep3Title">Si no se ve, prueba otra señal</strong>
+          <span id="helpStep3Text">Vuelve aquí y toca otra señal del mismo canal.</span>
+        </li>
+      </ol>
+      <p id="helpAdNote" class="note">Los anuncios son de la app AceStream, no de esta web.</p>
+      <button id="helpInstall" class="btn btn-ghost" type="button" hidden>Instalar esta web en el móvil</button>
+      <p class="note">Para tenerla como icono: en Chrome, menú ⋮ → <strong>Añadir a pantalla de inicio</strong>.</p>
+    </div>
+  </dialog>
+
+  <dialog id="aboutDialog" class="sheet" aria-labelledby="aboutTitle">
+    <div class="sheet-head">
+      <h2 id="aboutTitle">Acerca de</h2>
+      <button class="icon-btn icon-btn-dark" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    <div class="sheet-body">
+      <p><strong>La TV de Emilio</strong> · versión <span id="aboutVersion">—</span></p>
+      <p>Lista: <span id="aboutSource">—</span> · actualizada el <span id="aboutUpdated">—</span>.</p>
+      <p id="aboutCounts"></p>
+      <p>Esta web no incluye canales ni vídeo. Solo abre enlaces de tu lista en la app AceStream. El vídeo usa P2P: mientras ves, también subes trozos a otros, como AceStream.</p>
+      <p>No hay cuentas, cookies de terceros ni analítica. Tus favoritos y el último canal se guardan solo en este móvil.</p>
+      <p class="note">Si AceStream no está instalado, la web te mostrará cómo instalarlo.</p>
+    </div>
+  </dialog>
+
+  <div id="launch" class="launch" hidden role="dialog" aria-modal="true" aria-labelledby="launchTitle">
+    <div class="launch-box">
+      <div id="launchSpinner" class="spinner" aria-hidden="true"></div>
+      <h2 id="launchTitle">Abriendo AceStream…</h2>
+      <p id="launchName" class="launch-name"></p>
+      <p id="launchHelp" class="launch-help" hidden>Parece que AceStream no está instalado. Instálalo y vuelve a tocar el canal.</p>
+      <a id="launchRetry" class="btn btn-light" href="#">Tocar aquí si no se abre</a>
+      <a id="launchStore" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=org.acestream.node" target="_blank" rel="noopener" hidden>Instalar AceStream</a>
+      <button id="launchBack" class="btn btn-ghost btn-on-dark" type="button">Volver</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="empty">Activa JavaScript para usar La TV de Emilio.</p></noscript>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
