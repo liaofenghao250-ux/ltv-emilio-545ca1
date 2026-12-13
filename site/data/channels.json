@@ -73,7 +73,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-laliga.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-laliga-2",
@@ -86,7 +88,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-laliga-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "laliga-tv-hypermotion",
@@ -114,7 +118,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-laliga-tv-hypermotion.png",
+      "logoBg": "dark"
     },
     {
       "id": "laliga-tv-hypermotion-2",
@@ -137,7 +143,9 @@
           "label": "Señal 3"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-laliga-tv-hypermotion-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "laliga-tv-hypermotion-3",
@@ -150,7 +158,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-laliga-tv-hypermotion-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-laliga",
@@ -292,7 +302,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-2",
@@ -326,7 +338,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-3",
@@ -355,7 +369,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-4",
@@ -379,7 +395,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-4.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-5",
@@ -397,7 +415,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-5.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-6",
@@ -415,7 +435,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-6.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-7",
@@ -433,7 +455,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-7.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-liga-de-campeones-8",
@@ -446,7 +470,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-liga-de-campeones-8.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-vamos",
@@ -539,7 +565,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-real-madrid-tv.png",
+      "logoBg": "dark"
     },
     {
       "id": "rfef-tv",
@@ -567,7 +595,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/monogram-rfef-tv.png",
+      "logoBg": "light"
     },
     {
       "id": "m-plus-laliga-4",
@@ -597,7 +627,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-premier-sports-1.png",
+      "logoBg": "dark"
     },
     {
       "id": "premier-sports-2",
@@ -611,7 +643,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-premier-sports-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "sky-sports-football",
@@ -625,7 +659,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-sky-sports-football.png",
+      "logoBg": "light"
     },
     {
       "id": "skysp-pl",
@@ -639,7 +675,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-skysp-pl.png",
+      "logoBg": "light"
     },
     {
       "id": "ch-66724039d254",
@@ -653,7 +691,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-1.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-25a83fc61530",
@@ -667,7 +707,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-290dd24c5f5b",
@@ -681,7 +723,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-065720e31f26",
@@ -695,7 +739,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-371a6a0dd7f4",
@@ -709,7 +755,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-baloncesto",
@@ -737,7 +785,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-baloncesto.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-baloncesto-2",
@@ -755,7 +805,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-baloncesto-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-baloncesto-3",
@@ -768,7 +820,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-baloncesto-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-baloncesto",
@@ -796,7 +850,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-baloncesto.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-baloncesto-2",
@@ -809,7 +865,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-baloncesto-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-baloncesto-3",
@@ -827,7 +885,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-baloncesto-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "nba-espn",
@@ -846,7 +906,7 @@
           "label": "Señal 2"
         }
       ],
-      "logoBg": "dark",
+      "logoBg": "light",
       "source": "elcano"
     },
     {
@@ -875,7 +935,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-nba-league-pass.png",
+      "logoBg": "dark"
     },
     {
       "id": "nba-tv",
@@ -889,7 +951,9 @@
           "label": "EE. UU.",
           "language": "US"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-nba-tv.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-38d62389fe6c",
@@ -903,7 +967,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-f1",
@@ -922,7 +988,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-f1.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-motogp",
@@ -950,7 +1018,9 @@
           "label": "Señal 4"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-motogp.png",
+      "logoBg": "dark"
     },
     {
       "id": "fast-funbox",
@@ -964,7 +1034,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-fast-funbox.png",
+      "logoBg": "dark"
     },
     {
       "id": "sky-sport-tennis",
@@ -982,7 +1054,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-sky-sport-tennis.png",
+      "logoBg": "light"
     },
     {
       "id": "tennis-channel",
@@ -1007,7 +1081,7 @@
           "language": "US"
         }
       ],
-      "logoBg": "light",
+      "logoBg": "dark",
       "source": "elcano"
     },
     {
@@ -1022,7 +1096,9 @@
           "label": "Italiano",
           "language": "IT"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-supertennis.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-golf",
@@ -1046,7 +1122,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-golf.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-golf-2",
@@ -1064,7 +1142,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-golf-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "bein-sports-3-tr",
@@ -1077,7 +1157,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-bein-sports-3-tr.png",
+      "logoBg": "light"
     },
     {
       "id": "bein-sports-tr",
@@ -1090,13 +1172,15 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-bein-sports-tr.png",
+      "logoBg": "light"
     },
     {
       "id": "dazn-1",
       "name": "DAZN 1",
       "category": "otros",
-      "logo": "assets/logos/dazn-1.png",
+      "logo": "assets/logos/brand-dazn-1.png",
       "signals": [
         {
           "hash": "43572587b8e9fd112d43b66a36f8ab2c591d87d1",
@@ -1145,7 +1229,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "dazn-4",
@@ -1164,7 +1250,9 @@
           "language": "ES"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-dazn-4.png",
+      "logoBg": "dark"
     },
     {
       "id": "eurosport-1",
@@ -1224,7 +1312,9 @@
           "label": "Señal 3"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-eurosport-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-deportes",
@@ -1474,7 +1564,7 @@
           "label": "Señal 3"
         }
       ],
-      "logoBg": "dark",
+      "logoBg": "light",
       "source": "elcano"
     },
     {
@@ -1488,7 +1578,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-onetoro-tv.png",
+      "logoBg": "light"
     },
     {
       "id": "paramount-plus-ufc",
@@ -1521,7 +1613,9 @@
           "label": "Señal 5"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-paramount-ufc.png",
+      "logoBg": "light"
     },
     {
       "id": "sport-tv-plus",
@@ -1534,7 +1628,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-sport-tv.png",
+      "logoBg": "dark"
     },
     {
       "id": "sport-tv3",
@@ -1557,7 +1653,9 @@
           "label": "Señal 3"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-sport-tv3.png",
+      "logoBg": "dark"
     },
     {
       "id": "teledeporte",
@@ -1581,7 +1679,7 @@
           "label": "Señal 3"
         }
       ],
-      "logoBg": "light",
+      "logoBg": "dark",
       "source": "elcano"
     },
     {
@@ -1596,7 +1694,9 @@
           "label": "Español",
           "language": "ES"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-dazn-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "fightbox",
@@ -1610,7 +1710,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-fightbox.png",
+      "logoBg": "light"
     },
     {
       "id": "sky-sports-cricket",
@@ -1624,7 +1726,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-sky-sports-cricket.png",
+      "logoBg": "light"
     },
     {
       "id": "ufc",
@@ -1638,7 +1742,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-ufc.png",
+      "logoBg": "light"
     },
     {
       "id": "ch-bcbc1fc0e6f8",
@@ -1652,7 +1758,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-e8115a644d61",
@@ -1666,7 +1774,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-42471dbf0469",
@@ -1680,7 +1790,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-1bb0ff080ae3",
@@ -1694,7 +1806,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-d49e8e141acb",
@@ -1708,7 +1822,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-5b59a18276eb",
@@ -1722,7 +1838,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-3a04334afe39",
@@ -1736,7 +1854,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "amazon-prime-video-6",
@@ -1750,7 +1870,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-amazon-prime-video-6.png",
+      "logoBg": "light"
     },
     {
       "id": "bein-sports-1",
@@ -1764,7 +1886,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bein-sports-1.png",
+      "logoBg": "light"
     },
     {
       "id": "bein-sports-2",
@@ -1778,7 +1902,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bein-sports-2.png",
+      "logoBg": "light"
     },
     {
       "id": "bein-sports-3",
@@ -1792,7 +1918,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bein-sports-3.png",
+      "logoBg": "light"
     },
     {
       "id": "bt-sport-espn",
@@ -1806,7 +1934,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bt-sport-espn.png",
+      "logoBg": "dark"
     },
     {
       "id": "bt-sport-1",
@@ -1820,7 +1950,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bt-sport-1.png",
+      "logoBg": "dark"
     },
     {
       "id": "bt-sport-2",
@@ -1834,7 +1966,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bt-sport-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "bt-sport-3",
@@ -1848,7 +1982,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-bt-sport-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-1",
@@ -1862,7 +1998,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-1.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-2",
@@ -1876,7 +2014,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-2.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-3",
@@ -1890,7 +2030,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-3.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-4",
@@ -1904,7 +2046,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-4.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-5",
@@ -1918,7 +2062,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-5.png",
+      "logoBg": "dark"
     },
     {
       "id": "eleven-sports-6",
@@ -1932,7 +2078,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-eleven-sports-6.png",
+      "logoBg": "dark"
     },
     {
       "id": "espn",
@@ -1952,7 +2100,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-espn.png",
+      "logoBg": "light"
     },
     {
       "id": "espn-2",
@@ -1966,7 +2116,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-espn-2.png",
+      "logoBg": "light"
     },
     {
       "id": "espn-4",
@@ -1980,7 +2132,9 @@
           "label": "Bélgica",
           "language": "BE"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-espn-4.png",
+      "logoBg": "light"
     },
     {
       "id": "espn2",
@@ -1994,7 +2148,9 @@
           "label": "EE. UU.",
           "language": "US"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-espn2.png",
+      "logoBg": "light"
     },
     {
       "id": "fox-sports-1",
@@ -2008,7 +2164,9 @@
           "label": "EE. UU.",
           "language": "US"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-fox-sports-1.png",
+      "logoBg": "light"
     },
     {
       "id": "fox-sports-2",
@@ -2022,7 +2180,9 @@
           "label": "EE. UU.",
           "language": "US"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-fox-sports-2.png",
+      "logoBg": "light"
     },
     {
       "id": "m-1-global",
@@ -2036,7 +2196,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-m-1-global.jpg",
+      "logoBg": "dark"
     },
     {
       "id": "setanta-live-1",
@@ -2050,7 +2212,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-setanta-live-1.png",
+      "logoBg": "light"
     },
     {
       "id": "setanta-live-2",
@@ -2064,7 +2228,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-setanta-live-2.png",
+      "logoBg": "light"
     },
     {
       "id": "sky-sports-arena",
@@ -2078,7 +2244,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-sky-sports-arena.png",
+      "logoBg": "light"
     },
     {
       "id": "sky-sports-main-event",
@@ -2092,7 +2260,9 @@
           "label": "Reino Unido",
           "language": "UK"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-sky-sports-main-event.png",
+      "logoBg": "light"
     },
     {
       "id": "viasat-sport",
@@ -2106,7 +2276,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/monogram-viasat-sport.png",
+      "logoBg": "light"
     },
     {
       "id": "ziggo-sport",
@@ -2120,7 +2292,9 @@
           "label": "Países Bajos",
           "language": "NL"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-ziggo-sport.png",
+      "logoBg": "light"
     },
     {
       "id": "ziggo-sport-2",
@@ -2134,7 +2308,9 @@
           "label": "Países Bajos",
           "language": "NL"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-ziggo-sport-2.png",
+      "logoBg": "light"
     },
     {
       "id": "ziggo-sport-6",
@@ -2148,7 +2324,9 @@
           "label": "Países Bajos",
           "language": "NL"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-ziggo-sport-6.png",
+      "logoBg": "light"
     },
     {
       "id": "ch-1a56cc809bdc",
@@ -2162,7 +2340,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-a0568bb8c9ea",
@@ -2176,7 +2356,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-3c2349f03429",
@@ -2190,7 +2372,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-1db53104c737",
@@ -2204,7 +2388,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-c1d7bc31d4cb",
@@ -2218,7 +2404,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-5fec74046961",
@@ -2232,7 +2420,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-29b926c1c78a",
@@ -2246,7 +2436,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-c70ec86b64ed",
@@ -2260,7 +2452,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "ch-cbeef144295c",
@@ -2274,7 +2468,9 @@
           "label": "Ruso",
           "language": "RU"
         }
-      ]
+      ],
+      "logo": "assets/logos/brand-.png",
+      "logoBg": "dark"
     },
     {
       "id": "cuatro",
@@ -2287,7 +2483,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-cuatro.png",
+      "logoBg": "light"
     },
     {
       "id": "esport3",
@@ -2316,7 +2514,7 @@
           "label": "Señal 4"
         }
       ],
-      "logoBg": "light",
+      "logoBg": "dark",
       "source": "elcano"
     },
     {
@@ -2335,7 +2533,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-la-1-tve.png",
+      "logoBg": "light"
     },
     {
       "id": "la-2-tve",
@@ -2353,7 +2553,9 @@
           "label": "Señal 2"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-la-2-tve.png",
+      "logoBg": "dark"
     },
     {
       "id": "m-plus-0",
@@ -2366,7 +2568,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-m-0.png",
+      "logoBg": "dark"
     },
     {
       "id": "telecinco",
@@ -2379,7 +2583,9 @@
           "label": "Señal 1"
         }
       ],
-      "source": "elcano"
+      "source": "elcano",
+      "logo": "assets/logos/brand-telecinco.png",
+      "logoBg": "light"
     }
   ]
 }
