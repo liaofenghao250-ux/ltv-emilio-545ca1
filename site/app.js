@@ -89,7 +89,10 @@ function initials(name) {
 function logoNode(channel, large = false, id = '') {
   const box = el('span', `logo${large ? ' logo-lg' : ''} cat-${channel.category}`);
   if (id) box.id = id;
-  box.append(el('span', 'initial', initials(channel.name)));
+  const initial = el('span', 'initial', initials(channel.name));
+  // Con logo real no se muestra la inicial detrás; si la imagen falla, vuelve.
+  initial.hidden = Boolean(channel.logo);
+  box.append(initial);
   if (channel.logo) {
     box.classList.add(channel.logoBg === 'light' ? 'logo-light' : 'logo-dark');
     const img = document.createElement('img');
@@ -101,12 +104,19 @@ function logoNode(channel, large = false, id = '') {
     img.height = large ? 60 : 54;
     img.style.opacity = '0';
     img.style.transition = 'opacity .15s ease';
-    const show = () => { img.style.opacity = '1'; };
+    const show = () => {
+      img.style.opacity = '1';
+      initial.hidden = true;
+    };
+    const fail = () => {
+      img.remove();
+      initial.hidden = false;
+    };
     img.addEventListener('load', show, { once: true });
-    img.addEventListener('error', () => img.remove(), { once: true });
+    img.addEventListener('error', fail, { once: true });
     if (img.complete) {
       if (img.naturalWidth > 0) show();
-      else img.remove();
+      else fail();
     }
     box.append(img);
   }

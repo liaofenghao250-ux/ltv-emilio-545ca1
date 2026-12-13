@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE = 'latv-v4';
+const CACHE = 'latv-v5';
 const ASSETS = [
   './',
   './index.html',
